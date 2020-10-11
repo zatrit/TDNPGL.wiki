@@ -4,4 +4,4 @@ I'm recommending you call it *[Game name].Assets*.
 Secondary you need create **Xamarin Forms**, **WinForms** or **GTKSharp** application,
 I'm recommending you call it *[Game name].[Platform name]*.
 
-After this you need add references to **TDNPGL.Core** to all this projects and *TDNPGL.Views.[Platform name]* to running project.
+After this you need add references to **TDNPGL.Core** to all this projects and *TDNPGL.Views.[Platform name]* to game client project.
